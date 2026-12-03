@@ -1,9 +1,3 @@
-# DevOps Assessment
-
-Terraform and IAM policy solutions for five tasks. Written answers and design reasoning are in [NOTES.md](NOTES.md); a step-by-step PDF is in [docs/DevOps_Assessment_Documentation.pdf](docs/DevOps_Assessment_Documentation.pdf).
-
-> Status: validated offline only (`terraform fmt`, `init -backend=false`, `validate`, JSON parse). No `plan` or `apply` has been run against AWS.
-
 ## Layout
 
 ```
