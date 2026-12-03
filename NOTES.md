@@ -1,6 +1,3 @@
-# NOTES
-
-Design decisions and written answers for the five tasks. Terraform was only validated offline (`fmt`, `init -backend=false`, `validate`); nothing has been applied to AWS.
 
 ## Task 1 - Multi-instance EC2
 
